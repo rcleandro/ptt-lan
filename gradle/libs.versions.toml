@@ -2,7 +2,7 @@
 # Build plugins / tooling
 agp = "9.5.2"
 kotlin = "2.4.21"
-detekt = "2.0.0-alpha.6"
+detekt = "2.0.0-alpha.7"
 ktlint = "14.2.0"
 ktlintEngine = "1.8.0"
 benManesVersions = "0.67.0"
@@ -21,7 +21,7 @@ serialization = "1.13.0"
 kotlinxDatetime = "0.8.0"
 
 # Networking
-ktor = "3.6.1"
+ktor = "3.6.2"
 
 # Persistence / storage
 sqldelight = "2.4.1"
@@ -48,7 +48,7 @@ androidxUiautomator = "2.4.1"
 androidxProfileinstaller = "1.4.1"
 wire = "7.2.2"
 uiTestJunit4 = "1.13.0"
-robolectric = "4.18"
+robolectric = "4.18.1"
 roborazzi = "1.79.0"
 
 wearCompose = "1.7.2"
