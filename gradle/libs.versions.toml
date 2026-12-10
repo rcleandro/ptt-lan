@@ -1,8 +1,8 @@
 [versions]
 # Build plugins / tooling
 agp = "9.5.2"
-kotlin = "2.4.21"
-detekt = "2.0.0-alpha.6"
+kotlin = "2.5.0"
+detekt = "2.0.0-alpha.7"
 ktlint = "14.2.0"
 ktlintEngine = "1.8.0"
 benManesVersions = "0.67.0"
@@ -10,8 +10,8 @@ dokka = "2.3.0"
 kover = "0.9.11"
 
 # Compose / UI
-compose = "1.12.2"
-material3 = "1.9.0"
+compose = "1.13.0"
+material3 = "1.13.0"
 materialIconsExtended = "1.7.3"
 androidx-core-ktx = "1.19.1"
 
@@ -21,7 +21,7 @@ serialization = "1.13.0"
 kotlinxDatetime = "0.8.0"
 
 # Networking
-ktor = "3.6.1"
+ktor = "3.6.2"
 
 # Persistence / storage
 sqldelight = "2.4.1"
@@ -39,7 +39,7 @@ kopus = "1.6.1.3"
 logback = "1.6.8"
 
 # Testing
-mockk = "1.14.12"
+mockk = "1.14.13"
 turbine = "1.2.1"
 junit = "1.3.0"
 androidxTestRunner = "1.7.0"
@@ -48,13 +48,13 @@ androidxUiautomator = "2.4.1"
 androidxProfileinstaller = "1.4.1"
 wire = "7.2.2"
 uiTestJunit4 = "1.13.0"
-robolectric = "4.18"
-roborazzi = "1.79.0"
+robolectric = "4.18.1"
+roborazzi = "1.81.0"
 
 wearCompose = "1.7.2"
 activityCompose = "1.13.0"
 androidxWindow = "1.5.1"
-wearOngoing = "1.1.0"
+wearOngoing = "1.1.1"
 wearInput = "1.2.0"
 wearToolingPreview = "1.0.0"
 
